@@ -1,2 +1,2 @@
-# Sten-sax-pase
+# Stensaxpase
 Type.3
